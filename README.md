@@ -9,18 +9,6 @@
 
 ---
 
-###  Featured Repositories
-
-Check out some of my active work:
--  Windows Defense Scenarios
--  Competition Infrastructure Scripts
--  Mac Malware Analysis
--  Jira Workflows & Integrations
-
-> You can find these pinned on my GitHub profile! :)
-
----
-
 ##  Currently Learning
 
 -  **AI Regulations and Compliance Standards**
