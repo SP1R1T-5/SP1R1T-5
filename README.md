@@ -1,7 +1,7 @@
 <!-- GitHub Profile README for Jonathan -->
 
 ##  Hi, I'm Jonathan!
- I have a Masters degree in Digital Forensics & Cybersecurity with a concentration in Risk, Policy, and Compliance.
+ I'm an Info Sec. Auditor at the Center for Internet Security (CIS)
  
  I've competed with UAlbany's Cyber Defense Org. in the Collegiate Cyber Defense Challenge in the Northeast Region, RITSec's ISTS, and CyberSkyline's National Cyber League to name few competitions.
  
